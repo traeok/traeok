@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="36" viewBox="0 0 92 36">
+  <title>moorse</title>
+  <style>
+    rect { fill: #edf6f2; stroke: #c0d8ce }
+    g { fill: #38745f }
+    text { fill: #24483f }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #13231f; stroke: #304a41 }
+      g { fill: #94cdb7 }
+      text { fill: #d1e7df }
+    }
+  </style>
+  <rect x=".5" y="2.5" width="91" height="31" rx="5"/>
+  <g transform="translate(7 13)" shape-rendering="crispEdges">
+    <path id="ring" fill-rule="evenodd" d="M3 0h4v1h2v2h1v4H9v2H7v1H3V9H1V7H0V3h1V1h2z M3 2v1H2v4h1v1h4V7h1V3H7V2z"/>
+    <use href="#ring" x="12"/>
+    <path d="M5 4h2v2H5z M17 4h2v2h-2z"/>
+  </g>
+  <text x="34" y="22.5" font-family="Geist Mono, ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="500">moorse</text>
+</svg>

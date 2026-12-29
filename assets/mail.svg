@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="14" viewBox="0 0 9 7">
+  <title>Email</title>
+  <style>
+    path { fill: #38745f }
+    @media (prefers-color-scheme: dark) { path { fill: #94cdb7 } }
+  </style>
+  <path fill-rule="evenodd" d="M0 0h9v7H0z M1 1h7v5H1z"/>
+  <path d="M1 1h1v1H1z M2 2h1v1H2z M3 3h3v1H3z M6 2h1v1H6z M7 1h1v1H7z"/>
+</svg>

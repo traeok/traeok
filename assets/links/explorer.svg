@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="36" viewBox="0 0 202 36">
+  <title>Explorer for VS Code</title>
+  <style>
+    rect { fill: #edf6f2; stroke: #c0d8ce }
+    g { fill: #38745f }
+    text { fill: #24483f }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #13231f; stroke: #304a41 }
+      g { fill: #94cdb7 }
+      text { fill: #d1e7df }
+    }
+  </style>
+  <rect x=".5" y="2.5" width="201" height="31" rx="5"/>
+  <g transform="translate(9 10)" shape-rendering="crispEdges">
+    <path opacity=".22" d="M2 2h5v2h9v10H2z"/>
+    <path d="M0 1h1V0h6v1h1v1h9v1h1v12h-1v1H1v-1H0z M2 2v3h14V4H7V3H6V2z M2 7v7h14V7z" fill-rule="evenodd"/>
+  </g>
+  <text x="34" y="22.5" font-family="Geist Mono, ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="500">Explorer for VS Code</text>
+</svg>

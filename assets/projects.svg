@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" fill="#b2dacc">
+  <title>My active projects</title>
+  <style>
+    @media (max-width: 350px) { .stars { display: none } }
+    @media (max-width: 260px) { text { font-size: 14px } }
+    @media (max-width: 230px) { .arrow { display: none } }
+  </style>
+  <rect width="100%" height="40" rx="5" fill="#0b0e0e"/>
+  <g transform="translate(14 6) scale(2)">
+    <!-- Satellite -->
+    <path fill="#57877f" d="M2 1h1v1h1v1h1v1h1v1H5v1H4V5H3V4H2V3H1V2h1z M8 8h2v1h1v1h1v1h1v1h-1v1h-1v-1h-1v-1H9v-1H8z M5 5h1v1H5z M8 5h1v1H8z"/>
+    <path d="M2 1h1v1H2z M1 2h1v1H1z M4 3h1v1H4z M3 4h1v1H3z M10 9h1v1h-1z M9 10h1v1H9z M12 11h1v1h-1z M11 12h1v1h-1z"/>
+    <path fill="#e1f5e9" d="M7 4h2v1h1v2H9v1H8v1H7v1H5V9H4V7h1V6h1V5h1z M9 0h1v1h1v1h1v1h1v1h1v1h-3V4h-1V3H9z M13 0h1v1h-1z"/>
+    <path fill="#82b5a9" d="M8 6h1v1H8v1H7v1H6V8h1V7h1z M4 9h1v1H4z M0 9h1v2H0z M2 12h2v1H2z M2 10h1v1H2z"/>
+  </g>
+  <text x="54" y="26" font-family="Geist Mono, ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="-.5">My active projects</text>
+  <svg x="100%" overflow="visible">
+    <path class="stars" opacity=".4" d="M-111 24h2v2h-2z M-88 11h2v2h-2z M-74 30h1v1h-1z M-53 15h3v3h-3z M-47 27h1v1h-1z"/>
+    <path class="arrow" transform="translate(-28 14) scale(2)" d="M1 0h5v5H5V2H4v1H3v1H2v1H1v1H0V5h1V4h1V3h1V2h1V1H1z"/>
+  </svg>
+</svg>

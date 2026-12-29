@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" fill="#b2dacc">
+  <title>Zowe</title>
+  <style>
+    @media (max-width: 260px) { text { font-size: 14px } }
+    @media (max-width: 230px) { .arrow { display: none } }
+  </style>
+  <rect width="100%" height="40" rx="5" fill="#0b0e0e"/>
+  <g transform="translate(16 8) scale(2)">
+    <!-- Terminal -->
+    <path fill="#527e76" d="M1 1h10v1h1v7h-1v1H7v1h2v1H3v-1h2v-1H1V9H0V2h1z"/>
+    <path d="M1 0h10v1h1v7h-1v1H1V8H0V1h1z M3 11h6v1H3z"/>
+    <path fill="#173532" d="M1 1h10v7H1z"/>
+    <path fill="#e1f5e9" d="M3 2h1v1h1v1h1v1H5v1H4v1H3V6h1V5h1V4H4V3H3z M6 6h3v1H6z"/>
+  </g>
+  <text x="54" y="26" font-family="Geist Mono, ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="-.5">Zowe</text>
+  <svg x="100%" overflow="visible">
+    <path opacity=".4" d="M-122 11h2v2h-2z M-92 29h2v2h-2z M-68 18h3v3h-3z M-49 8h1v1h-1z M-41 28h2v2h-2z"/>
+    <path class="arrow" transform="translate(-28 14) scale(2)" d="M1 0h5v5H5V2H4v1H3v1H2v1H1v1H0V5h1V4h1V3h1V2h1V1H1z"/>
+  </svg>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="36" viewBox="0 0 123 36">
+  <title>Remote SSH</title>
+  <style>
+    rect { fill: #edf6f2; stroke: #c0d8ce }
+    g { fill: #38745f }
+    text { fill: #24483f }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #13231f; stroke: #304a41 }
+      g { fill: #94cdb7 }
+      text { fill: #d1e7df }
+    }
+  </style>
+  <rect x=".5" y="2.5" width="122" height="31" rx="5"/>
+  <g transform="translate(8 12)" shape-rendering="crispEdges">
+    <path fill-rule="evenodd" d="M3 0h5v1h2v2h1v6h-1v2H8v1H3v-1H1V9H0V3h1V1h2z M3 3v1H2v4h1v1h5V8h1V4H8V3z"/>
+    <path d="M10 5h10v2h-1v4h-2V7h-2v3h-2V7h-3z"/>
+  </g>
+  <text x="34" y="22.5" font-family="Geist Mono, ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="500">Remote SSH</text>
+</svg>
